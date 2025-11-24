@@ -1,6 +1,7 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, inject, OnInit, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Login } from './features/auth/login/login';
+import { ApiService } from './core/services/api-service';
 
 @Component({
   selector: 'app-root',
@@ -11,9 +12,16 @@ import { Login } from './features/auth/login/login';
 })
 export class App implements OnInit {
 
+  private api = inject(ApiService);
+
   ngOnInit() {
     
   }
 
   protected readonly title = signal('front-notes-app');
+
+  crearNota(){
+    this.api.createNote();
+  }
+
 }
