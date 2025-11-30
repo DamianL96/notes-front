@@ -1,7 +1,8 @@
-import { HttpClient, HttpHeaders } from '@angular/common/http';
+import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { TokenService } from './token-service';
-import { Observable } from 'rxjs';
+import { DetalleNota } from '../../features/notes/interfaces/detalleNota';
+import { ModificarNota } from '../../features/notes/interfaces/modificar-nota';
+
 
 @Injectable({
   providedIn: 'root'
@@ -14,11 +15,6 @@ export class ApiService {
 
 
   createNote(){
-   // let token = this.tokenLocalStorage.getToken();
-
-    /*const headers = new HttpHeaders({
-      'Authorization': `Bearer ${token}`
-    });*/
 
     const body = {}
 
@@ -27,4 +23,26 @@ export class ApiService {
         console.log(response);
       })
   }
+
+  getNote(id:number){
+    this.http.get<DetalleNota>(this.urlNotes+`/${id}`)
+    .subscribe(response =>{
+      console.log(response);
+    })
+  }
+
+  putNote(){
+    let nota: ModificarNota = {
+      "id":11,
+      "titulo": "titulo nota 11",
+      "cuerpo": "cuerpo nota 11"
+    }
+
+    this.http.put<ModificarNota>(this.urlNotes, nota)
+      .subscribe(response =>{
+        console.log(response);
+      });
+  }
+
+
 }

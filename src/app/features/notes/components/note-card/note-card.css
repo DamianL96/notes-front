@@ -1,0 +1,43 @@
+.card-note{
+
+    width: min(45dvw,10rem);
+    padding: min(4dvw, .875rem);
+
+    background-color: var(--card-bg);
+
+    
+}
+
+.card-title{
+    font-size: clamp(0.875rem,3vw,1rem);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.card-content{
+    font-size:clamp(0.875rem,3vw,1rem);
+
+    padding: 0;
+
+    color: var(--text-content);
+
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    line-height: 1.5;
+
+
+    overflow: hidden;
+}
+
+.card-footer{
+    display: flex;
+    align-items:center;
+    justify-content: end;
+    font-size: clamp(0.875rem,3vw,1rem);
+    color: var(--text-light);
+    
+    margin-top: auto;
+
+    font-weight: 100;
+}

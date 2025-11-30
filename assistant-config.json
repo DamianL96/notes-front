@@ -1,0 +1,14 @@
+{
+  "policy": "guide-only",
+  "mode": "guide-only",
+  "description": "El asistente solo actuará como guía; no editará archivos ni aplicará parches. Responderá únicamente vía chat cuando el usuario pregunte.",
+  "allowedPaths": ["src/**"],
+  "forbiddenPaths": ["package.json", "angular.json", "node_modules/**", ".git/**"],
+  "allowedExtensions": [".ts", ".html", ".css", ".scss", ".md"],
+  "maxLinesPerPatch": 0,
+  "createBranch": null,
+  "requireManualApproval": true,
+  "persistBetweenSessions": true,
+  "createdBy": "user-authorization",
+  "createdAt": "2025-11-30T00:00:00Z"
+}

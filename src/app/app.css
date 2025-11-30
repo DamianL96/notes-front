@@ -1,0 +1,7 @@
+.notas{
+    display: flex;
+    
+    padding: 0 auto;
+    flex-wrap: wrap;
+    gap: 8vw 4vw;
+}

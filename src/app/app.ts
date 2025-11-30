@@ -1,18 +1,19 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Login } from './features/auth/login/login';
-import { ApiService } from './core/services/api-service';
+import { MatCardModule } from '@angular/material/card';
+import { NoteCard } from './features/notes/components/note-card/note-card';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, Login],
+  imports: [RouterOutlet, Login, NoteCard],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App implements OnInit {
+export class App {
 
-  private api = inject(ApiService);
+  /*private api = inject(ApiService);
 
   ngOnInit() {
     
@@ -23,5 +24,13 @@ export class App implements OnInit {
   crearNota(){
     this.api.createNote();
   }
+
+  verNota(){
+    this.api.getNote(11);
+  }
+
+  modificarNota(){
+    this.api.putNote();
+  }*/
 
 }
