@@ -1,5 +1,5 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
 import { Login } from './features/auth/login/login';
 import { MatCardModule } from '@angular/material/card';
 import { NoteCard } from './features/notes/components/note-card/note-card';
@@ -7,7 +7,7 @@ import { NoteCard } from './features/notes/components/note-card/note-card';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, Login, NoteCard],
+  imports: [RouterOutlet, Login, NoteCard, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
