@@ -1,11 +1,9 @@
 .card-note{
 
     width: min(45dvw,17.5rem);
+
     padding: var(--space-responsive-sm);
-
     background-color: var(--card-bg);
-
-    
 }
 
 .card-title{

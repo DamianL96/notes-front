@@ -1,11 +1,7 @@
 /* You can add global styles to this file, and also import other style files */
 
 :root{
-    --app-bg: hsl(0,0%,90%);
-    --card-bg: hsl(0,0%,95%);
-
-    --text-content:hsl(0,0%,30%);
-    --text-light:hsl(0,0%,60%);
+   
 
 
      /* ---------------------------------------- */
@@ -58,6 +54,12 @@
   /* 5. COLOR SYSTEM (M3-style)               */
   /* Podés cambiar primary y genero todo dinámico */
   /* ---------------------------------------- */
+  --app-bg: hsl(0,0%,90%);
+  --card-bg: hsl(0,0%,95%);
+
+  --text-content:hsl(0,0%,30%);
+  --text-light:hsl(0,0%,60%);
+
   --color-primary: #6750a4;
   --color-on-primary: #ffffff;
   --color-secondary: #625b71;
