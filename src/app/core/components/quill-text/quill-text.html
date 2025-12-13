@@ -1,9 +1,12 @@
-<form>
+<form [formGroup]="form">
 
     <quill-editor 
+        formControlName="content"
+        format="object"
         id="editor"
         [modules]="moduleQuill" 
-        placeholder="Escriba aquí">
+        placeholder="Escriba aquí"
+        (onEditorCreated)="onEditorReady()">
     </quill-editor>
 
 </form>
