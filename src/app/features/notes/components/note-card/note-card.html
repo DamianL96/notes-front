@@ -1,16 +1,16 @@
-<mat-card appearance="filled" class="card-note">
+<mat-card (click)="verNotaCompleta()"  appearance="filled" class="card-note">
     <mat-card-title class="card-title">
-        Titulo de tarjeta
+        {{nota().titulo}}
     </mat-card-title>
 
     <mat-card-content class="card-content">
-        Contenido de tarjeta Lorem ipsum dolor sit, amet consectetur adipisicing elit. Necessitatibus, a fuga illo odio molestias unde error nam architecto quidem reprehenderit, sit in aspernatur? Dolor quo magnam quod iste, nam ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi eaque velit maxime, sequi labore quis blanditiis necessitatibus laboriosam itaque, omnis ratione eum ut fuga illo sunt est vero enim harum?
+        {{nota().cuerpo}}
     </mat-card-content>
 
     <mat-card-footer class="card-footer">
         <svg xmlns="http://www.w3.org/2000/svg" width="0.875rem" height="0.875rem" viewBox="0 0 24 24" fill="none" stroke="var(--text-light)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10"/>
             <polyline points="12 6 12 12 16 14"/>
-        </svg> 13:04
+        </svg> {{nota().fecha_modificacion}}
     </mat-card-footer>
 </mat-card>

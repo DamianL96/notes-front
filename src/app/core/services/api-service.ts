@@ -2,6 +2,9 @@ import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { DetalleNota } from '../../features/notes/interfaces/detalleNota';
 import { ModificarNota } from '../../features/notes/interfaces/modificar-nota';
+import { map, Observable } from 'rxjs';
+import { PageResponse } from '../interfaces/page-response';
+import { ColaboracionNotaPreviewResponse } from '../interfaces/colaboracion-nota-preview-response';
 
 
 @Injectable({
@@ -10,9 +13,9 @@ import { ModificarNota } from '../../features/notes/interfaces/modificar-nota';
 export class ApiService {
   
   private http = inject(HttpClient);
-  //private tokenLocalStorage = inject(TokenService);
   urlNotes = "http://localhost:8080/api/v1/notas"; 
-
+  urlGetAllNotes = "http://localhost:8080/api/v1/colaboracion/mias";
+  page = "?page=0&size=4&sort=id,asc";
 
   createNote(){
 
@@ -24,11 +27,8 @@ export class ApiService {
       })
   }
 
-  getNote(id:number){
-    this.http.get<DetalleNota>(this.urlNotes+`/${id}`)
-    .subscribe(response =>{
-      console.log(response);
-    })
+  getNote(id:number): Observable<DetalleNota>{
+    return this.http.get<DetalleNota>(this.urlNotes+`/${id}`);
   }
 
   putNote(){
@@ -44,5 +44,12 @@ export class ApiService {
       });
   }
 
+
+  getAllNotes(): Observable<ColaboracionNotaPreviewResponse[]>{
+    return this.http.get<PageResponse<ColaboracionNotaPreviewResponse>>(this.urlGetAllNotes+this.page)
+      .pipe(
+        map(response => response.content)
+      );
+  }
 
 }

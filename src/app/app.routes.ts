@@ -25,7 +25,7 @@ export const routes: Routes = [
         component: RegisterPage
     },
     {
-        path:'note',
+        path:'note/:id',
         component: NotePage
     },
     {

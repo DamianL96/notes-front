@@ -8,15 +8,23 @@ li{
 }
 
 .section-list-of-cards{
+    margin: 0 auto;
 }
 
 .list-of-cards{
-    /*chusmear google keep como refe*/
+    max-width: 1400px;
+
     display: flex;
-    flex-direction: column;
-    background-color: aqua;
+    flex-wrap: wrap;
+    
+    gap: min(16px, 4vw);
+    margin: 0 auto;
+    padding: min(16px, 4vw);
+    
 }
 
 .item-of-list{
-    flex: 1 1 auto;
+  min-width: 150px;
+  flex: 1 1 calc(50% - 8px);
+  max-width: 320px;
 }

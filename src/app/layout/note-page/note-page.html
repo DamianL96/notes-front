@@ -1,1 +1,20 @@
-<p>note-page works!</p>
+
+@if(nota.value(); as notaData){
+
+    <form action="">
+        <mat-form-field>
+            <mat-label>{{notaData.cuerpo}}</mat-label>
+            <textarea matInput></textarea>
+        </mat-form-field>
+    </form>
+
+    <h1>{{notaData.titulo}}</h1>
+
+    <input type="text" placeholder="{{notaData.cuerpo}}">
+    
+    <p>{{notaData.fecha_modificacion}}</p>
+} @else{
+    <p>Cargando...</p>
+}
+
+

@@ -3,11 +3,12 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 import { Login } from './features/auth/login/login';
 import { MatCardModule } from '@angular/material/card';
 import { NoteCard } from './features/notes/components/note-card/note-card';
+import { QuillText } from './core/components/quill-text/quill-text';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, Login, NoteCard, RouterLink],
+  imports: [RouterOutlet, Login, NoteCard, RouterLink, QuillText],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
